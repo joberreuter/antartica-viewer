@@ -25,6 +25,10 @@
     return;
   }
 
+  // Días que no se muestran en el mapa (vuelo sobre la zona de Punta Arenas).
+  const DIAS_OCULTOS = new Set(['2023-11-16']);
+  photos = photos.filter((p) => !DIAS_OCULTOS.has(p.date));
+
   photos.sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
   infoCount.textContent = `${photos.length} foto${photos.length === 1 ? '' : 's'} geoetiquetada${photos.length === 1 ? '' : 's'}`;
 

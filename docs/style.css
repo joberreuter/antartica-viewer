@@ -23,6 +23,21 @@ html, body {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
+#creditos {
+  top: auto;
+  bottom: 44px;
+  max-width: min(320px, calc(100vw - 52px));
+  line-height: 1.45;
+}
+
+#creditos summary {
+  cursor: pointer;
+}
+
+#creditos p {
+  margin: 8px 0 0;
+}
+
 .photo-popup {
   text-align: center;
 }
